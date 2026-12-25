@@ -8,9 +8,9 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("ReoGrid TestCase")]
 [assembly: AssemblyDescription(".NET Spreadsheet Control")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("unvell.com")]
+[assembly: AssemblyCompany("UNVELL Inc.")]
 [assembly: AssemblyProduct("ReoGrid")]
-[assembly: AssemblyCopyright("Copyright © 2012-2016 unvell.com, All Rights Seserved.")]
+[assembly: AssemblyCopyright("Copyright © 2012-2026 UNVELL Inc. All rights reserved.")]
 [assembly: AssemblyTrademark("ReoGrid.NET")]
 [assembly: AssemblyCulture("")]
 

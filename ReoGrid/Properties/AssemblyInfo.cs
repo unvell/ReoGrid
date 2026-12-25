@@ -8,9 +8,9 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("ReoGrid")]
 [assembly: AssemblyDescription("Powerful and fast open source .NET spreadsheet component. Compatible with Excel 2007 format or later. Simple APIs to open/edit/save/print an Excel spreadsheet in the .NET application.")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("unvell")]
+[assembly: AssemblyCompany("UNVELL Inc.")]
 [assembly: AssemblyProduct("ReoGrid")]
-[assembly: AssemblyCopyright("Copyright © 2012-2025 Jingwood & UNVELL Inc., All rights reserved.")]
+[assembly: AssemblyCopyright("Copyright © 2012-2026 UNVELL Inc. All rights reserved.")]
 [assembly: AssemblyTrademark("ReoGrid.NET")]
 [assembly: AssemblyCulture("")]
 

@@ -9,7 +9,7 @@
  * IMPLIED WARRANTIES OF MERCHANTABILITY AND/OR FITNESS FOR A PARTICULAR
  * PURPOSE.
  *
- * This software released under LGPLv3 license.
+ * This software is released under the MIT license.
  * 
  * Author:        Jing Lu <lujing at unvell.com>
  * Contributors:  Rick Meyer

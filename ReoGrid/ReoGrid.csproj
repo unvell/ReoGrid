@@ -28,7 +28,7 @@
     <Configurations>Debug;Release;Pack</Configurations>
   </PropertyGroup>
 	<PropertyGroup>
-		<Authors>Jingwood</Authors>
+		<Authors>UNVELL Inc.</Authors>
 		<Company>UNVELL Inc.</Company>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<PackageProjectUrl>https://reogrid.net</PackageProjectUrl>
@@ -41,7 +41,7 @@
 		<Description>Powerful and lightweight open source .NET spreadsheet component. Compatible with Excel 2007 format or later. Simple APIs to open/edit/save/print an Excel spreadsheet in the .NET application.</Description>
 		<SignAssembly>true</SignAssembly>
 		<ApplicationIcon>favicon.ico</ApplicationIcon>
-		<Copyright>2012-2025 (c) Jingwood, UNVELL Inc., all rights reserved.</Copyright>
+		<Copyright>Copyright © 2012-2026 UNVELL Inc. All rights reserved.</Copyright>
 		<PackageTags>spreadsheet excel drawing grid workbook worksheet chart data formula script macro outline print</PackageTags>
 		<PackageReleaseNotes>https://github.com/unvell/ReoGrid/releases/tag/v3.2.0</PackageReleaseNotes>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
@@ -75,10 +75,6 @@
 			<HintPath>..\Ref\unvell.ReoScript.dll</HintPath>
 		</Reference>
 	</ItemGroup>
-	<ItemGroup>
-	  <None Remove="Resources\EULA_EN.txt" />
-	</ItemGroup>
-
 	<ItemGroup>
 		<Reference Update="System.Core">
 			<RequiredTargetFramework>3.5</RequiredTargetFramework>
@@ -148,9 +144,6 @@
     </BootstrapperPackage>
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="Resources\EULA_EN.txt" />
-  </ItemGroup>
-  <ItemGroup>
     <None Update="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -160,6 +153,7 @@
       <PackagePath></PackagePath>
     </None>
 	  <None Include="..\README.md" Pack="true" PackagePath="\" />
+	  <None Include="..\LICENSE" Pack="true" PackagePath="\" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.IO.Compression" />

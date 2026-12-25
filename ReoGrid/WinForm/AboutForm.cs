@@ -45,7 +45,8 @@ namespace unvell.ReoGrid.WinForm
 			lnkHP.Click += (s, e) => RGUtility.OpenFileOrLink(lnkHP.Text);
 			labVersion.Text = "version " + ProductVersion.ToString();
 
-			textBox2.Text = unvell.ReoGrid.Properties.Resources.EULA_EN;
+			// LICENSE may be checked out with LF line endings, which TextBox does not break on
+			textBox2.Text = unvell.ReoGrid.Properties.Resources.LICENSE.Replace("\r\n", "\n").Replace("\n", Environment.NewLine);
 		}
 	}
 }

@@ -35,7 +35,7 @@
   </PropertyGroup>
   <PropertyGroup>
     <ApplicationIcon>favicon.ico</ApplicationIcon>
-    <Authors>Jingwood</Authors>
+    <Authors>UNVELL Inc.</Authors>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Antlr3.Runtime">

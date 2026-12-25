@@ -36,7 +36,7 @@
   </PropertyGroup>
   <PropertyGroup>
     <ApplicationIcon>favicon.ico</ApplicationIcon>
-    <Authors>Jingwood</Authors>
+    <Authors>UNVELL Inc.</Authors>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Extension|AnyCPU'">
     <OutputPath>bin\Extension\</OutputPath>

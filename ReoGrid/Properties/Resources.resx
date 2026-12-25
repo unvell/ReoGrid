@@ -139,8 +139,8 @@
   <data name="full_col_select" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\resources\full_col_select.cur;System.Byte[], mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="EULA_EN" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\EULA_EN.txt;System.String, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;shift_jis</value>
+  <data name="LICENSE" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\..\LICENSE;System.String, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-8</value>
   </data>
   <data name="eye_16xLG_png" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\resources\eye_16xlg.png.dat;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>

@@ -81,11 +81,11 @@ namespace unvell.ReoGrid.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to END-USER LICENSE AGREEMENT FOR UNVELL IMPORTANT PLEASE READ THE TERMS AND CONDITIONS OF THIS LICENSE AGREEMENT CAREFULLY BEFORE CONTINUING WITH THIS PROGRAM INSTALL: UNVELL End-User License Agreement (&quot;EULA&quot;) is a legal agreement between you (either an individual or a single entity) and UNVELL. for the UNVELL software product(s) identified above which may include associated software components, media, printed materials, and &quot;online&quot; or electronic documentation (&quot;EULA&quot;). By installing, copying, or otherwise  [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to MIT License.
         /// </summary>
-        internal static string EULA_EN {
+        internal static string LICENSE {
             get {
-                return ResourceManager.GetString("EULA_EN", resourceCulture);
+                return ResourceManager.GetString("LICENSE", resourceCulture);
             }
         }
         
